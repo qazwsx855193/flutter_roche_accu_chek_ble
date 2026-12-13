@@ -1,0 +1,29 @@
+name: ble_glucose
+description: >-
+  Reads stored readings from a paired Bluetooth glucose meter over the
+  standard Bluetooth Glucose Profile (service 0x1808), read-only, with an
+  optional background read when the meter starts sending. Android only.
+version: 0.1.0
+repository: https://github.com/qazwsx855193/flutter_roche_accu_chek_ble
+issue_tracker: https://github.com/qazwsx855193/flutter_roche_accu_chek_ble/issues
+publish_to: 'none'
+
+environment:
+  sdk: ^3.10.4
+  flutter: '>=3.3.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: io.github.qazwsx855193.ble_glucose
+        pluginClass: BleGlucosePlugin
